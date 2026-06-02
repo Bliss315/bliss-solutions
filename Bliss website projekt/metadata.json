@@ -1,0 +1,6 @@
+{
+  "name": "Bliss Solutions",
+  "description": "Premium Digital- & Marketingagentur aus Leipzig für Kassen- und Buchungssysteme, Social Media, Branding, Medienproduktion und Printservice.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
